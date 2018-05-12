@@ -12,3 +12,7 @@
 | i=3              |   A   |   D   | **E** | **R** |   N   |   O   |
 | i=4              |   A   |   D   |   E   | **N** | **R** |   O   |
 | i=5              |   A   |   D   |   E   |   N   | **O** | **R** |
+
+## Complexidade
+
+O(n) = n log n
