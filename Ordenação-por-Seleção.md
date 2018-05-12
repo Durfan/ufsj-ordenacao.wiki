@@ -13,6 +13,8 @@
 
 **Complexidade:** O(n) = n log n
 
+***
+
 ### Vantagens
 
 * Custo linear no tamanho da entrada para o número de movimentos de registros;
