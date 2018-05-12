@@ -12,3 +12,14 @@
 | i=5              |   A   |   D   |   E   |   N   | **O** | **R** |
 
 **Complexidade:** O(n) = n log n
+
+## Vantagens
+
+* Custo linear no tamanho da entrada para o número de movimentos de registros;
+* É o algoritmo a ser utilizado para arquivos com registros muito grandes;
+* É muito interessante para arquivos pequenos.
+
+## Desvantagens
+
+* O fato de o arquivo já estar ordenado não ajuda em nada, pois o custo continua quadrático;
+* O algoritmo não é estável.
