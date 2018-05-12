@@ -5,8 +5,8 @@
 1. [Shellsort]()
 1. [Quicksort]()
 1. [Heapsort]()
+* [Referência]()
 
 ***
-* [Referência]()
 
 ![](https://i.imgur.com/7IKJES7.png)
