@@ -1,4 +1,4 @@
-# Algoritmo:
+## Algoritmo:
 
 * Selecione o menor item do vetor;
 * Troque-o com o item da primeira posição do vetor;
