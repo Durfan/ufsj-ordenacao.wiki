@@ -89,3 +89,15 @@ Exemplo do estado do vetor em cada chamada recursiva do procedimento Ordena:
 | 4                |       |       |       |   N   | **R** |   O   |
 | 5                |       |       |       |       |   O   | **R** |
 |                  |   A   |   D   |   E   |   N   |   O   |   R   |
+
+**Vantagens**
+
+* É extremamente eficiente para ordenar arquivos de dados;
+* Necessita de apenas uma pequena pilha como memória auxiliar;
+* Requer cerca de `n log n` comparações em média para ordenar `n` itens.
+
+**Desvantagens**
+
+* Pior caso: `O(n2)` comparações;
+* Implementação é muito delicada e difícil: Um pequeno engano pode levar a efeitos inesperados para algumas entradas de dados;
+* **Não é estável**.
