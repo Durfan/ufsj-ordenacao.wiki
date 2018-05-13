@@ -9,6 +9,6 @@
 1. [[Heapsort|Heapsort]]  
 
 * [[Complexidade|Complexidade]]  
-* [[Referências|Referências]]
+* [[Referência|https://github.com/Durfan/ufsj-ordenacao/blob/master/docs/ordenacao.pdf]]
 
 [[https://github.com/Durfan/ufsj-ordenacao/blob/master/docs/ufsj_logo.png|alt=UFSJ]]
