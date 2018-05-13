@@ -1,5 +1,7 @@
 # AED's II
 
+**Algoritmos de ordenação**
+
 1. [[Ordenação por Seleção|Ordenação por Seleção]]  
 1. [[Ordenação por Inserção|Ordenação por Inserção]]  
 1. [[Shellsort|Shellsort]]  
