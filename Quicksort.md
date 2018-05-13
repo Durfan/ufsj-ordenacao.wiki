@@ -21,3 +21,4 @@ Ao final, o vetor `A[Esq..Dir]` está particionado de tal forma que:
 
 * Os itens em `A[esq]`, `A[esq + 1]`, . . . , `A[j]` são menores ou iguais a `x`
 * Os itens em `A[i]`, `A[i + 1]`, . . . , `A[dir]` são maiores ou iguais a `x`
+* Ilustração do processo de partição:
