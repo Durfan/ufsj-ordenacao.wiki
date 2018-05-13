@@ -12,9 +12,9 @@ Exemplo de utilização:
 |                  | 1 | 2 | 3 | 4 | 5 | 6 |
 |------------------|---|---|---|---|---|---|
 | Chaves iniciais: | O | R | D | E | N | A |
-| h=4              | N | A | D | E | O | R |
-| h=2              | D | A | N | E | O | R |
-| h=1              | D | E | O | R | N | A |
+| `h=4`            | N | A | D | E | O | R |
+| `h=2`            | D | A | N | E | O | R |
+| `h=1`            | D | E | O | R | N | A |
 
 * Quando `h=1` Shellsort corresponde ao algoritmo de ordenação por inserção;
 * Como escolher o valor de `h`:
