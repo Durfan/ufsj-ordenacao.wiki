@@ -9,5 +9,4 @@
 
 [[Referência|Referência]]
 
-***
 [[https://github.com/Durfan/ufsj-ordenacao/blob/master/docs/ufsj_logo.png|alt=UFSJ]]
