@@ -13,13 +13,15 @@
 
 ***
 
-### Vantagens
+### Considerações sobre o algoritmo:
+
+**Vantagens**
 
 * Custo linear no tamanho da entrada para o número de movimentos de registros;
 * É o algoritmo a ser utilizado para arquivos com registros muito grandes;
 * É muito interessante para arquivos pequenos.
 
-### Desvantagens
+**Desvantagens**
 
 * O fato de o arquivo já estar ordenado não ajuda em nada, pois o custo continua quadrático;
 * O algoritmo não é **estável**.
