@@ -56,3 +56,25 @@ void shellsort(Vetor a, Indice *n) {
     } while (h != 1);
 }
 ```
+
+### Considerações sobre o algoritmo:
+
+* A implementação do Shellsort não utiliza registros sentinelas;
+* Seriam necessários h registros sentinelas, uma para cada h-ordenação;
+* A razão da eficiência do algoritmo ainda não é conhecida;
+* Ninguém ainda foi capaz de analisar o algoritmo;
+* A sua análise contém alguns problemas matemáticos muito difíceis, a começar pela própria sequência de incrementos;
+* O que se sabe é que cada incremento não deve ser múltiplo do anterior;
+* Conjecturas referente ao número de comparações para a seqüência de Knuth:
+    * Conjectura 1: C(n) = O(n1,25)
+    * Conjectura 2: C(n) = O(n(ln n)2)
+
+**Vantagens**
+
+* Shellsort é uma ótima opção para arquivos de tamanho moderado;
+* Sua implementação é simples e requer uma quantidade de código pequena.
+
+**Desvantagens**
+
+* O tempo de execução do algoritmo é sensível à ordem inicial do arquivo;
+* O método ****não é estável****.
