@@ -16,7 +16,7 @@ Exemplo de utilização:
 | h=2              | D | A | N | E | O | R |
 | h=1              | D | E | O | R | N | A |
 
-* Quando h = 1 Shellsort corresponde ao algoritmo de ordenação por inserção;
+* Quando h=1 Shellsort corresponde ao algoritmo de ordenação por inserção;
 * Como escolher o valor de h:
     * Sequência para h:  
         h(s)=3h(s−1)+1, para s>1  
