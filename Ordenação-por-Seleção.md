@@ -12,6 +12,18 @@
 | i=5              |   A   |   D   |   E   |   N   | **O** | **R** |
 
 ```c
+#define MAX_TAM 50
+
+typedef int ChaveTipo;
+typedef int Indice;
+
+typedef struct Item {
+    ChaveTipo chave;
+    /* outros componentes */
+} Item;
+
+typedef Item Vetor[MAX_TAM + 1];
+
 void selecao(Vetor a, Indice *n) {
     Indice i, j, min;
     Item x;
