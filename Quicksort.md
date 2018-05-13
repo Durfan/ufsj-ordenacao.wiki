@@ -4,7 +4,20 @@
 * Os problemas menores são ordenados independentemente;
 * Os resultados são combinados para produzir a solução final;
 * A parte mais delicada do método é o processo de partição;
-* O vetor A[Esq..Dir] é rearranjado por meio da escolha arbitrária de um pivô x;
+* O vetor `A[Esq..Dir]` é rearranjado por meio da escolha arbitrária de um pivô `x`;
 * O vetor A é particionado em duas partes:
-    * A parte esquerda com chaves menores ou iguais a x;
-    * A parte direita com chaves maiores ou iguais a x.
+    * A parte esquerda com chaves menores ou iguais a `x`;
+    * A parte direita com chaves maiores ou iguais a `x`.
+
+### Algoritmo para o particionamento:
+
+1. Escolha arbitrariamente um pivô `x`
+1. Percorra o vetor a partir da esquerda até que `A[i] ≥ x`
+1. Percorra o vetor a partir da direita até que `A[j] ≤ x`
+1. Troque `A[i]` com `A[j]`
+1. Continue este processo até os apontadores `i` e `j` se cruzarem
+
+Ao final, o vetor `A[Esq..Dir]` está particionado de tal forma que:
+
+* Os itens em `A[esq]`, `A[esq + 1]`, . . . , `A[j]` são menores ou iguais a `x`
+* Os itens em `A[i]`, `A[i + 1]`, . . . , `A[dir]` são maiores ou iguais a `x`
