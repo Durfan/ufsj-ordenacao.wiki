@@ -12,6 +12,34 @@ Em cada passo a partir de i=2 faça:
 | i=5              | **D** | **E** | **N** | **O** | **R** |   A   |
 | i=6              | **A** | **D** | **E** | **N** | **O** | **R** |
 
+```c
+#define MAX_TAM 50
+
+typedef int ChaveTipo;
+typedef int Indice;
+
+typedef struct Item {
+    ChaveTipo chave;
+    /* outros componentes */
+} Item;
+
+typedef Item Vetor[MAX_TAM + 1];
+
+void insercao(Vetor a, Indice *n) {
+    Indice i, j;
+    Item x;
+    for (i = 2; i <= *n; i++) {
+        x = a[i];
+        j = i - 1;
+        a[0] = x; /* sentinela */
+        while (x.chave < a[j].chave) {
+            a[j+1] = a[j]; j--;
+        }
+        a[j+1] = x;
+    }
+}
+```
+
 ***
 
 ### Considerações sobre o algoritmo:
