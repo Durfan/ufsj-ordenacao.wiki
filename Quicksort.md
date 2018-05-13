@@ -63,3 +63,18 @@ void particionar(Indice esq, Indice dir, Indice *i, Indice *j, Vetor a) {
     } while (*i <= *j);
 }
 ```
+
+O anel interno do procedimento `particionar` é extremamente simples (razão pela qual o algoritmo Quicksort é tão rápido)
+
+```c
+void ordenar(Indice esq, Indice dir, Vetor a) {
+    Indice i, j;
+    particionar(esq, dir, &i, &j, a); 
+    if (esq < j) ordenar(esq, j, a);
+    if (i < dir) ordenar(i, dir, a);
+}
+
+void quicksort(Vetor a, Indice *n) {
+    ordenar(1, *n, a);
+}
+```
