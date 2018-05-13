@@ -28,3 +28,17 @@ Possui o mesmo princípio de funcionamento da ordenação por seleção:
 1. Alterar a prioridade de um item;
 1. Remover um item qualquer;
 1. Ajuntar duas filas de prioridades em uma única.
+
+**Lista linear ordenada:**
+
+* Construir: `O(n log n)`;
+* Inserir: `O(n)`;
+* Retirar: `O(1)`;
+* Ajuntar: `O(n)`.
+
+**Lista linear não-ordenada:**
+
+* Construir: `O(n)`;
+* Inserir: `O(1)`;
+* Retirar: `O(n)`;
+* Ajuntar: `O(1)` para apontadores e `O(n)` para arranjos.
