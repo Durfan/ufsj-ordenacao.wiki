@@ -24,4 +24,4 @@
 ### Desvantagens
 
 * O fato de o arquivo já estar ordenado não ajuda em nada, pois o custo continua quadrático;
-* O algoritmo não é estável.
+* O algoritmo não é **estável**.
