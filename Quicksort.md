@@ -12,8 +12,8 @@
 ### Algoritmo para o particionamento:
 
 1. Escolha arbitrariamente um pivô `x`
-1. Percorra o vetor a partir da esquerda até que `A[i] ≥ x`
-1. Percorra o vetor a partir da direita até que `A[j] ≤ x`
+1. Percorra o vetor a partir da esquerda até que `A[i] >= x`
+1. Percorra o vetor a partir da direita até que `A[j] <= x`
 1. Troque `A[i]` com `A[j]`
 1. Continue este processo até os apontadores `i` e `j` se cruzarem
 
