@@ -32,3 +32,34 @@ Ao final, o vetor `A[Esq..Dir]` está particionado de tal forma que:
 * O pivô `x` é escolhido como sendo `A[(i+j)div2]`
 * Como inicialmente `i=1` e `j=6`, então `x=A[3]=D`
 * Ao final do processo de partição, `i` e `j` se cruzam em `i=3` e `j=2`
+
+```c
+#define MAX_TAM 50
+
+typedef int ChaveTipo;
+typedef int Indice;
+
+typedef struct Item {
+    ChaveTipo chave;
+    /* outros componentes */
+} Item;
+
+typedef Item Vetor[MAX_TAM + 1];
+
+void particionar(Indice esq, Indice dir, Indice *i, Indice *j, Vetor a) {
+    Item x, w;
+    *i = esq;
+    *j = dir;
+    x = a[(*i + *j) / 2]; /* obtem o pivo x */
+    do {
+        while (x.chave > a[*i].chave) (*i)++;
+        while (x.chave < a[*j].chave) (*j)--;
+        if (*i <= *j) {
+            w = a[*i];
+            a[*i] = a[*j];
+            a[*j] = w;
+            (*i)++; (*j)--;
+        }
+    } while (*i <= *j);
+}
+```
