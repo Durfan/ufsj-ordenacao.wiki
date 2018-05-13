@@ -11,6 +11,24 @@
 | i=4              |   A   |   D   |   E   | **N** | **R** |   O   |
 | i=5              |   A   |   D   |   E   |   N   | **O** | **R** |
 
+```c
+void selecao(Vetor a, Indice *n) {
+    Indice i, j, min;
+    Item x;
+    for (i = 1; i <= *n - 1; i++) {
+        min = i;
+        for (j = i + 1; j <= *n; j++) {
+            if (a[j].chave < a[min].chave) {
+                min = j;
+            }
+        }
+        x = a[min];
+        a[min] = a[i];
+        a[i] = x;
+    }
+}
+```
+
 ***
 
 ### Considerações sobre o algoritmo:
