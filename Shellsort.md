@@ -7,9 +7,19 @@ Problema com o algoritmo de ordenação por inserção:
 * Todo h-ésimo item leva a uma seqüência ordenada;
 * Tal sequência é dita estar h-ordenada.
 
+Exemplo de utilização:
+
 |                  | 1 | 2 | 3 | 4 | 5 | 6 |
 |------------------|---|---|---|---|---|---|
 | Chaves iniciais: | O | R | D | E | N | A |
 | h=4              | N | A | D | E | O | R |
 | h=2              | D | A | N | E | O | R |
 | h=1              | D | E | O | R | N | A |
+
+* Quando h = 1 Shellsort corresponde ao algoritmo de ordenação por inserção;
+* Como escolher o valor de h:
+    * Sequência para h:  
+        h(s)=3h(s−1)+1, para s>1  
+        h(s)=1, para s=1
+* Knuth (1973) mostrou experimentalmente que esta seqüência é difícil de ser batida por mais de 20% em eficiência;
+* A seqüência para h corresponde a 1, 4, 13, 40, 121, 364, 1.093, 3.280, ...
