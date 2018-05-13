@@ -90,6 +90,10 @@ Exemplo do estado do vetor em cada chamada recursiva do procedimento Ordena:
 | 5                |       |       |       |       |   O   | **R** |
 |                  |   A   |   D   |   E   |   N   |   O   |   R   |
 
+***
+
+### Considerações sobre o algoritmo:
+
 **Vantagens**
 
 * É extremamente eficiente para ordenar arquivos de dados;
