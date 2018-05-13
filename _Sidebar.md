@@ -5,7 +5,7 @@
 1. [Shellsort]()
 1. [Quicksort]()
 1. [Heapsort]()
-1. [Complexidade]()
+1. [Complexidade](https://github.com/Durfan/ufsj-ordenacao/wiki/Complexidade)
 * [Referência]()
 
 ***
