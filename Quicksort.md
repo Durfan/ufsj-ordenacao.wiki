@@ -80,3 +80,12 @@ void quicksort(Vetor a, Indice *n) {
 ```
 
 Exemplo do estado do vetor em cada chamada recursiva do procedimento Ordena:
+
+| Chaves iniciais: |   O   |   R   |   D   |   E   |   N   |   A   |
+|------------------|-------|-------|-------|-------|-------|-------|
+| 1                |   A   | **D** |   R   |   E   |   N   |   O   |
+| 2                | **A** |   D   |       |       |       |       |
+| 3                |       |       | **E** |   R   |   N   |   O   |
+| 4                |       |       |       |   N   | **R** |   O   |
+| 5                |       |       |       |       |   O   | **R** |
+|                  |   A   |   D   |   E   |   N   |   O   |   R   |
