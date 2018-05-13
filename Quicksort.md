@@ -78,3 +78,5 @@ void quicksort(Vetor a, Indice *n) {
     ordenar(1, *n, a);
 }
 ```
+
+Exemplo do estado do vetor em cada chamada recursiva do procedimento Ordena:
