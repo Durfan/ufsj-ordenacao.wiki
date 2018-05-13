@@ -2,8 +2,8 @@
 
 **Algoritmos de ordenação**
 
-1. [[Ordenação por Seleção|Ordenação por Seleção]]  
-1. [[Ordenação por Inserção|Ordenação por Inserção]]  
+1. [[Seleção|Ordenação por Seleção]]  
+1. [[Inserção|Ordenação por Inserção]]  
 1. [[Shellsort|Shellsort]]  
 1. [[Quicksort|Quicksort]]  
 1. [[Heapsort|Heapsort]]  
