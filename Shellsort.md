@@ -1,11 +1,11 @@
 * É uma extensão do algoritmo de ordenação por inserção.  
 Problema com o algoritmo de ordenação por inserção:
     * Troca a posição dos itens adjacentes para determinar o ponto de inserção;
-    * São efetuadas n−1 comparações e movimentações quando o menor item está na posição mais à direita no vetor.
+    * São efetuadas `n−1` comparações e movimentações quando o menor item está na posição mais à direita no vetor.
 * O método de Shell contorna este problema permitindo trocas de registros distantes um do outro;
-* Os itens separados de h posições são rearranjados;
-* Todo h-ésimo item leva a uma seqüência ordenada;
-* Tal sequência é dita estar h-ordenada.
+* Os itens separados de `h` posições são rearranjados;
+* Todo `h-ésimo` item leva a uma seqüência ordenada;
+* Tal sequência é dita estar `h-ordenada`.
 
 Exemplo de utilização:
 
@@ -16,13 +16,13 @@ Exemplo de utilização:
 | h=2              | D | A | N | E | O | R |
 | h=1              | D | E | O | R | N | A |
 
-* Quando h=1 Shellsort corresponde ao algoritmo de ordenação por inserção;
-* Como escolher o valor de h:
-    * Sequência para h:  
-        h(s)=3h(s−1)+1, para s>1  
-        h(s)=1, para s=1
+* Quando `h=1` Shellsort corresponde ao algoritmo de ordenação por inserção;
+* Como escolher o valor de `h`:
+    * Sequência para `h`:  
+        `h(s)=3h(s−1)+1`, para `s>1`  
+        `h(s)=1`, para `s=1`
 * Knuth (1973) mostrou experimentalmente que esta seqüência é difícil de ser batida por mais de 20% em eficiência;
-* A seqüência para h corresponde a 1, 4, 13, 40, 121, 364, 1.093, 3.280, ...
+* A seqüência para `h` corresponde a `1`, `4`, `13`, `40`, `121`, `364`, `1093`, `3280`, ...
 
 ```c
 #define MAX_TAM 50
@@ -60,14 +60,14 @@ void shellsort(Vetor a, Indice *n) {
 ### Considerações sobre o algoritmo:
 
 * A implementação do Shellsort não utiliza registros sentinelas;
-* Seriam necessários h registros sentinelas, uma para cada h-ordenação;
+* Seriam necessários `h` registros sentinelas, uma para cada `h-ordenação`;
 * A razão da eficiência do algoritmo ainda não é conhecida;
 * Ninguém ainda foi capaz de analisar o algoritmo;
 * A sua análise contém alguns problemas matemáticos muito difíceis, a começar pela própria sequência de incrementos;
 * O que se sabe é que cada incremento não deve ser múltiplo do anterior;
 * Conjecturas referente ao número de comparações para a seqüência de Knuth:
-    * Conjectura 1: C(n) = O(n1,25)
-    * Conjectura 2: C(n) = O(n(ln n)2)
+    * Conjectura 1: `C(n) = O(n1,25)`
+    * Conjectura 2: `C(n) = O(n(ln n)2)`
 
 **Vantagens**
 
