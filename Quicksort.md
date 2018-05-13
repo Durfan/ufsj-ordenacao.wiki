@@ -28,3 +28,7 @@ Ao final, o vetor `A[Esq..Dir]` está particionado de tal forma que:
 |   O   |   R   | **D** |   E   |   N   |   A   |
 |   A   |   R   | **D** |   E   |   N   |   O   |
 |   A   | **D** |   R   |   E   |   N   |   O   |
+
+* O pivô x é escolhido como sendo `A[(i + j)div2]`
+* Como inicialmente `i=1` e `j=6`, então `x=A[3]=D`
+* Ao final do processo de partição, `i` e `j` se cruzam em `i=3` e `j=2`
