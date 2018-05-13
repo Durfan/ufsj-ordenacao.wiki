@@ -6,3 +6,10 @@ Problema com o algoritmo de ordenação por inserção:
 * Os itens separados de h posições são rearranjados;
 * Todo h-ésimo item leva a uma seqüência ordenada;
 * Tal sequência é dita estar h-ordenada.
+
+|                  | 1 | 2 | 3 | 4 | 5 | 6 |
+|------------------|---|---|---|---|---|---|
+| Chaves iniciais: | O | R | D | E | N | A |
+| h=4              | N | A | D | E | O | R |
+| h=2              | D | A | N | E | O | R |
+| h=1              | D | E | O | R | N | A |
