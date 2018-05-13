@@ -11,8 +11,6 @@
 | i=4              |   A   |   D   |   E   | **N** | **R** |   O   |
 | i=5              |   A   |   D   |   E   |   N   | **O** | **R** |
 
-**Complexidade:** O(n) = n log n
-
 ***
 
 ### Vantagens
