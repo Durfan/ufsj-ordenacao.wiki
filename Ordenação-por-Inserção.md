@@ -18,7 +18,7 @@ Em cada passo a partir de i=2 faça:
 
 * O processo de ordenação pode ser terminado pelas condições:
     1. Um item com chave menor que o item em consideração é encontrado;
-    1. O final da seqüência destino é atingido à esquerda  .
+    1. O final da seqüência destino é atingido à esquerda.  
     **Solução:** Utilizar um registro sentinela na posição zero do vetor.
 * O número mínimo de comparações e movimentos ocorre quando os itens estão originalmente em ordem;
 * O número máximo ocorre quando os itens estão originalmente na ordem reversa;
