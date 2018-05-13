@@ -5,6 +5,7 @@
 1. [Shellsort]()
 1. [Quicksort]()
 1. [Heapsort]()
+1. [Complexidade]()
 * [Referência]()
 
 ***
