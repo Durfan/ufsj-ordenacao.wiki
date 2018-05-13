@@ -14,13 +14,14 @@ Em cada passo a partir de i=2 faça:
 
 ***
 
-### Vantagens
+### Considerações sobre o algoritmo:
 
-* Custo linear no tamanho da entrada para o número de movimentos de registros;
-* É o algoritmo a ser utilizado para arquivos com registros muito grandes;
-* É muito interessante para arquivos pequenos.
-
-### Desvantagens
-
-* O fato de o arquivo já estar ordenado não ajuda em nada, pois o custo continua quadrático;
-* O algoritmo não é **estável**.
+* O processo de ordenação pode ser terminado pelas condições:
+    1. Um item com chave menor que o item em consideração é encontrado;
+    1. O final da seqüência destino é atingido à esquerda  .
+    **Solução:** Utilizar um registro sentinela na posição zero do vetor.
+* O número mínimo de comparações e movimentos ocorre quando os itens estão originalmente em ordem;
+* O número máximo ocorre quando os itens estão originalmente na ordem reversa;
+* É o método a ser utilizado quando o arquivo está "quase" ordenado;
+* É um bom método quando se deseja adicionar uns poucos itens a um arquivo ordenado, pois o custo é linear;
+* O algoritmo de ordenação por inserção é **estável**.
